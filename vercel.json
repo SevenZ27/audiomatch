@@ -12,6 +12,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "audio-chi-ten.vercel.app"
+        }
+      ],
+      "destination": "https://audiomatch-id.vercel.app/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
