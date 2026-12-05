@@ -1,5 +1,7 @@
 # Stage-one validation — 20 October 2026
 
+> **Update 5 December 2026:** the app now lives at https://audiomatch-id.vercel.app and the source at https://github.com/SevenZ27/audiomatch. The address audio-chi-ten.vercel.app in this dated record permanently redirects there.
+
 Implemented and tested locally on branch `codex/audiomatch-stage-one`, based on `0bb5a9a`. Production has not been deployed.
 
 ## Changes

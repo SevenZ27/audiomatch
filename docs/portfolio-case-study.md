@@ -1,6 +1,6 @@
 # AudioMatch: from measurement data to an interactive comparison app
 
-[Live app](https://audio-chi-ten.vercel.app) · [Source code](https://github.com/SevenZ27/audio)
+[Live app](https://audiomatch-id.vercel.app) · [Source code](https://github.com/SevenZ27/audiomatch)
 
 AudioMatch is a React and TypeScript application for exploring headphone and earphone frequency-response measurements. It connects a reproducible Python data pipeline with product search, same-rig recommendations, a taste quiz, a PCA map and a browser-based A/B EQ illustration. The interface is in Indonesian.
 

@@ -19,7 +19,7 @@ the vocabulary (sub-bass, upper-mid, target curve).
 
 ## Live app
 
-https://audio-chi-ten.vercel.app
+https://audiomatch-id.vercel.app
 
 Read the [portfolio case study](docs/portfolio-case-study.md) for the data and application decisions, measured limitations and verification evidence. [Final release checks](docs/release-2026-10-20.md) cover the current release scope.
 
